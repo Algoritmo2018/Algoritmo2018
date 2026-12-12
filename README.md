@@ -2,16 +2,17 @@
 
 # Luis Chilembo Mateus
 
-### Software Developer • Backend • Laravel • Arquitetura • Automação
+### Software Developer • Backend • AWS & DevOps • Arquitetura • Automação
 
-Construindo soluções simples, sustentáveis e preparadas para crescer.
+Construo soluções simples, sustentáveis e preparadas para crescer.
+
+📍 Luanda, Angola · 🌍 Disponível para trabalho remoto
 
 <br>
 
-<a href="https://www.linkedin.com/in/luis-chilembo-mateus-9ba822234">
+<a href="https://www.linkedin.com/in/luis-chilembo-mateus-8b3216456">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
 <a href="mailto:luischilembomateus@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
@@ -20,88 +21,90 @@ Construindo soluções simples, sustentáveis e preparadas para crescer.
 
 ---
 
-## Sobre Mim
+## 👨‍💻 Sobre Mim
 
-Sou desenvolvedor de software com interesse em construir soluções que unem simplicidade, desempenho e capacidade de evolução.
+Sou desenvolvedor de software focado em **backend, arquitetura, cloud e DevOps**. Gosto de transformar problemas complexos em sistemas claros, escaláveis e sustentáveis.
 
-Gosto de transformar problemas em sistemas claros, escaláveis e sustentáveis, mantendo o equilíbrio entre velocidade de entrega, qualidade técnica e experiência de utilização.
+No meu trabalho procuro equilibrar **velocidade de entrega**, **qualidade técnica** e **boa experiência de utilização**. Acredito em melhoria contínua, boas práticas e em código que outras pessoas consigam entender e evoluir.
 
-Acredito em melhoria contínua, boas práticas e em criar software preparado para crescer.
-
-### Competências Principais:
-
-* Arquitetura Backend
-* APIs REST
-* Laravel & PHP
-* Java
-* Docker
-* Testes automatizados
-* Qualidade de código
-
-> Planear • Construir • Medir • Melhorar
+> **Planear • Construir • Medir • Melhorar**
 
 ---
 
-# Stack Principal
+## 🚀 Atualmente
 
-## Backend
+- 🧩 Desenvolvo sistemas backend e APIs com **Laravel**, focados em escalabilidade e qualidade
+- ☁️ Faço infraestrutura na **AWS**, com deploys automatizados e contentores **Docker**
+- 📚 Continuo a aprofundar **DevOps, cloud e arquitetura de software**
+
+---
+
+## 🎯 Competências Principais
+
+| Área | O que faço |
+|---|---|
+| **Backend** | Arquitetura backend, APIs REST, Laravel, PHP e Java |
+| **Cloud & DevOps** | AWS, Docker, CI/CD, Linux (Ubuntu Server), automação de deploys |
+| **Qualidade** | Testes automatizados, código limpo, revisão de código |
+| **Dados** | Modelação e otimização de bases de dados relacionais e NoSQL |
+
+---
+
+## 🛠️ Stack Principal
+
+### Backend
 
 <p>
-
 <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-
 <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+SmF2YSBpY29uPC90aXRsZT48cGF0aCBkPSJNOC44NTEgMTguNTZzLS45MTcuNTM0LjY1My43MTFjMS45MDIuMjE4IDIuODc0LjE4NyA0Ljk2OS0uMjExIDAgMCAuNTUyLjM0NiAxLjMyMS42NDYtNC42OTkgMi4wMTMtMTAuNjMzLS4xMTgtNi45NDMtMS4xNDlNOC4yNzYgMTUuOTMzcy0xLjAyOC43NjEuNTQyLjkyNGMyLjAzMi4yMDkgMy42MzYuMjI3IDYuNDEzLS4zMDggMCAwIC4zODQuMzg5Ljk4Ny42MDItNS42NzkgMS42NjEtMTIuMDA3LjEzLTcuOTQyLTEuMjE4TTEzLjExNiAxMS40NzVjMS4xNTggMS4zMzMtLjMwNCAyLjUzMy0uMzA0IDIuNTMzczIuOTM5LTEuNTE4IDEuNTg5LTMuNDE4Yy0xLjI2MS0xLjc3Mi0yLjIyOC0yLjY1MiAzLjAwNy01LjY4OCAwLS4wMDEtOC4yMTYgMi4wNTEtNC4yOTIgNi41NzNNMTkuMzMgMjAuNTA0cy42NzkuNTU5LS43NDcuOTkxYy0yLjcxMi44MjItMTEuMjg4IDEuMDY5LTEzLjY2OS4wMzMtLjg1Ni0uMzczLjc1LS44OSAxLjI1NC0uOTk4LjUyNy0uMTE0LjgyOC0uMDkzLjgyOC0uMDkzLS45NTMtLjY3MS02LjE1NiAxLjMxNy0yLjY0MyAxLjg4NyA5LjU4IDEuNTUzIDE3LjQ2Mi40NyAxNC45NzctMS44Mk05LjI5MiAxMy4yMXMtNC4zNjIgMS4wMzYtMS41NDQgMS40MTJjMS4xODkuMTU5IDMuNTYxLjEyMyA1Ljc3LS4wNjIgMS44MDYtLjE1MiAzLjYxOC0uNDc3IDMuNjE4LS40NzdzLS42MzcuMjcyLTEuMDk4LjU4N2MtNC40MjkgMS4xNjUtMTIuOTg2LjYyMy0xMC41MjItLjU2OCAyLjA4Mi0xLjAwNiAzLjc3Ni0uODkyIDMuNzc2LS44OTJNMTcuMTE2IDE3LjU4NGM0LjUwMy0yLjM0IDIuNDIxLTQuNTg5Ljk2OC00LjI4NS0uMzU1LjA3NC0uNTE1LjEzOC0uNTE1LjEzOHMuMTMyLS4yMDcuMzg1LS4yOTdjMi44NzUtMS4wMTEgNS4wODYgMi45ODEtLjkyOCA0LjU2MiAwLS4wMDEuMDctLjA2Mi44MDktLjExOE0xNC40MDEgMHMtMi40OTQgMi40OTQtMi4zNjUgNi4zM2MtMy44OTYgMy4wNzctLjg4OCA0LjgzMi0uMDAxIDYuODM2LTIuMjc0LTIuMDUzLTMuOTQzLTMuODU4LTIuODI0LTUuNTM5IDEuNjQ0LTIuNDY5IDYuMTk3LTMuNjY1IDUuMTktNy42MjdNOS43MzQgMjMuOTI0YzQuMzIyLjI3NyAxMC45NTktLjE1MyAxMS4xMTYtMi4xOTggMCAwLS4zMDIuNzc1LTMuNTcyIDEuMzkxLTMuNjg4LjY5NC04LjIzOS42MTMtMTAuOTM3LjE2OCAwLS4wMDEuNTUzLjQ1NyAzLjM5My42MzkiLz48L3N2Zz4=" alt="Java"/>
-
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge"/>
-
 </p>
 
----
-
----
-
-## Base de Dados
+### Cloud & DevOps
 
 <p>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+</p>
 
+### Base de Dados
+
+<p>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-
 <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"/>
-
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
 <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+</p>
 
+### Frontend
+
+<p>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=20232A"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
 </p>
 
 ---
 
-## Frontend
+## 🤝 Vamos conversar?
 
-<p>
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=20232A"/>
-
-</p>
+Estou aberto a projetos, colaborações e oportunidades em **backend, cloud e DevOps**.
+Fala comigo pelo [LinkedIn](https://www.linkedin.com/in/luis-chilembo-mateus-8b3216456) ou por [email](mailto:luischilembomateus@gmail.com).
 
 ---
 
 <div align="center">
- 
+
 ### Código claro. Sistemas escaláveis. Evolução contínua.
 
 </div>
